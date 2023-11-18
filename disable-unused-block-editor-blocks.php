@@ -6,7 +6,7 @@
 	Description:		Remove unused or unwanted blocks from Gutenberg block editor
 	Requires at least:	5.6
 	Requires PHP:		5.6
-	Version:			5.4
+	Version:			5.5
 	Author:				KubiQ
 	Author URI:			https://kubiq.sk
 	License:			GPL-2.0-or-later
@@ -223,12 +223,12 @@ class Disable_Unused_Block_Editor_Blocks{
 			$block = str_replace( 'core/', '', $block );
 			$block = esc_sql( $block );
 			$found_in_posts = $wpdb->get_var("SELECT ID FROM {$wpdb->posts} WHERE post_status IN ( {$this->get_usage_statuses_sql()} ) AND post_content LIKE '%<!-- wp:" . $block . "%' LIMIT 1");
-			if( ! $found_in_posts ){
+			if( ! $found_in_posts && current_theme_supports('widgets') ){
 				$found_in_widgets = $wpdb->get_var("SELECT option_id FROM {$wpdb->options} WHERE option_name = 'widget_block' AND option_value LIKE '%<!-- wp:" . $block . "%' LIMIT 1");
 				echo $found_in_widgets ? 1 : 0;
 				exit;
 			}
-			echo 1;
+			echo $found_in_posts ? 1 : 0;
 			exit;
 		}
 		exit;
