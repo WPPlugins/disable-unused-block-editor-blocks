@@ -6,7 +6,7 @@
 	Description:		Remove unused or unwanted blocks from Gutenberg block editor
 	Requires at least:	5.6
 	Requires PHP:		5.6
-	Version:			5.5
+	Version:			5.6
 	Author:				KubiQ
 	Author URI:			https://kubiq.sk
 	License:			GPL-2.0-or-later
@@ -116,7 +116,7 @@ class Disable_Unused_Block_Editor_Blocks{
 					• <?php esc_html_e( 'manage core/embed variations as separate blocks', 'dubeb' ) ?><br>
 				</p>
 				<p>
-					<?php printf( esc_html__( '%s to get all these amazing features!', 'dubeb' ), '<a href="https://wp-speedup.eu/shop/wordpress-plugins/pro-plugins/disable-unused-block-editor-blocks-pro/" target="_blank" class="button">' . esc_html__( 'BUY PRO VERSION', 'dubeb' ) . '</a>&nbsp;&nbsp;' ) ?>
+					<?php printf( esc_html__( '%s to get all these amazing features!', 'dubeb' ), '<a href="https://wp-speedup.eu/shop/wordpress-plugins/pro-plugins/disable-unused-block-editor-blocks-pro/" target="_blank" class="button">' . esc_html__( 'GET PRO VERSION', 'dubeb' ) . '</a>&nbsp;&nbsp;' ) ?>
 				</p>
 			</div>
 
