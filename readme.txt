@@ -2,10 +2,10 @@
 Contributors:		kubiq
 Donate link:		https://www.paypal.me/jakubnovaksl
 Tags:				gutenberg, disable gutenberg blocks, manage blocks, find used and unused blocks
-Tested up to:		6.5
+Tested up to:		6.9
 Requires at least:	5.6
 Requires PHP:		5.6
-Stable tag:			5.6
+Stable tag:			5.7
 License:			GPLv2 or later
 License URI:		http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,9 @@ This plugin will show you which block is already used in any post, page, custom 
 
 
 == Changelog ==
+
+= 5.7 =
+* Tested on WP 6.9
 
 = 5.6 =
 * Tested on WP 6.5

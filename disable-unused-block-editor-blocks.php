@@ -6,7 +6,7 @@
 	Description:		Remove unused or unwanted blocks from Gutenberg block editor
 	Requires at least:	5.6
 	Requires PHP:		5.6
-	Version:			5.6
+	Version:			5.7
 	Author:				KubiQ
 	Author URI:			https://kubiq.sk
 	License:			GPL-2.0-or-later
