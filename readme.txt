@@ -2,10 +2,10 @@
 Contributors:		kubiq
 Donate link:		https://www.paypal.me/jakubnovaksl
 Tags:				gutenberg, disable gutenberg blocks, manage blocks, find used and unused blocks
-Tested up to:		6.9
+Tested up to:		7.2
 Requires at least:	5.6
 Requires PHP:		5.6
-Stable tag:			5.7
+Stable tag:			5.8
 License:			GPLv2 or later
 License URI:		http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,6 +36,7 @@ This plugin will show you which block is already used in any post, page, custom 
 	<li>see a detailed usage report - where exactly is the block used and you can directly visit or edit that post</li>
 	<li>see all styles and variations for every single block</li>
 	<li>work with groups - group blocks by category, activation status or usage status</li>
+	<li>filter blocks by activation status, usage status, category, source, variations and styles - filters can be combined with each other, with groups and with search</li>
 	<li>enable or disable all blocks in a group with a single click</li>
 	<li>search and filter blocks by name, title or description</li>
 	<li>change post statuses applied for usage status detection - in free version it is set to publish, future, draft, pending and private</li>
@@ -52,6 +53,19 @@ This plugin will show you which block is already used in any post, page, custom 
 
 
 == Changelog ==
+
+= 5.8 =
+* Tested on WP 7.2
+* usage detection is much faster - all content is scanned in a few requests
+* usage detection now includes theme template files and patterns used in them
+* fix false usage of blocks with similar names (e.g. button / buttons)
+* fix usage of blocks with "core/" inside of their namespace
+* fix lost changes when toggling more blocks quickly, switch is reverted if saving fails
+* fix wrong icons of some blocks and prepare icons for React 19
+* fix cached admin scripts and styles after plugin update
+* fix translations from translate.wordpress.org - text domain changed to plugin slug
+* security: check user permissions in all requests, escape block titles
+* clean up settings after uninstall, blocks settings are kept if PRO version is installed
 
 = 5.7 =
 * Tested on WP 6.9
